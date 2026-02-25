@@ -1,0 +1,83 @@
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+input[type="text"] {
+    flex: 1;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 2px #000000 solid;
+    padding: 8px;
+}
+
+button[id="taskButton"] {
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: limegreen;
+    color: #FFFFFF;
+    border:none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+button[id="clearButton"] {
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: red;
+    color: #FFFFFF;
+    border:none;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-rows: auto auto auto auto;
+    gap: 5px;
+    min-height:50px;
+}
+
+.container > div {
+    padding: 40px;
+}
+
+
+.header {
+    grid-column: 1 / 4;
+    width: auto;
+    text-align: left;
+    font-weight: bold;
+    font-size: 36px;
+    color:rgb(0, 0, 0);
+
+}
+
+.taskBox {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    grid-column: 1 / 4;
+    grid-row: 2 / 4;
+    margin: auto;
+    width: 30%;
+    padding: 25px;
+    min-height: 180px;   
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+li{
+    font-size: 18px;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
